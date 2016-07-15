@@ -1,6 +1,7 @@
 #How to perform SQLite operations in android
 ##STEP 1: First Create a model class.
 I have created a Customer model in Customer in model package.It is just a simple POJO class.
+   
     public class Customer {
 
     private String customerId;
@@ -76,4 +77,5 @@ I have created a Customer model in Customer in model package.It is just a simple
         return firstName + ", " + lastName + ", " + email + ", " + phone + ", " + company;
     }
     }
+
 
