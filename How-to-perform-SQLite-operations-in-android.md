@@ -4,78 +4,78 @@ I have created a Customer model in Customer in model package.It is just a simple
    
     public class Customer {
 
-    private String customerId;
-    private String firstName;
-    private String lastName;
-    private String company;
-    private String phone;
-    private String email;
+        private String customerId;
+        private String firstName;
+        private String lastName;
+        private String company;
+        private String phone;
+        private String email;
 
-    public Customer() {
+        public Customer() {
 
-    }
+        }
 
-    public Customer(String _id, String _firstName, String _lastName, String _email, String _phone, String _company) {
-        this.customerId = _id;
-        this.firstName = _firstName;
-        this.lastName = _lastName;
-        this.email = _email;
-        this.company = _company;
-        this.phone = _phone;
-    }
+        public Customer(String _id, String _firstName, String _lastName, String _email, String _phone, String _company) {
+            this.customerId = _id;
+            this.firstName = _firstName;
+            this.lastName = _lastName;
+            this.email = _email;
+            this.company = _company;
+            this.phone = _phone;
+        }
 
-    public String getCustomerId() {
-        return customerId;
-    }
+        public String getCustomerId() {
+            return customerId;
+        }
 
-    public void setCustomerId(String customerId) {
-        this.customerId = customerId;
-    }
+        public void setCustomerId(String customerId) {
+            this.customerId = customerId;
+        }
 
-    public String getFirstName() {
-        return firstName;
-    }
+       public String getFirstName() {
+            return firstName;
+        }
 
-    public void setFirstName(String firstName) {
-        this.firstName = firstName;
-    }
+        public void setFirstName(String firstName) {
+            this.firstName = firstName;
+        }
 
-    public String getLastName() {
-        return lastName;
-    }
+        public String getLastName() {
+            return lastName;
+        }
 
-    public void setLastName(String lastName) {
-        this.lastName = lastName;
-    }
+        public void setLastName(String lastName) {
+            this.lastName = lastName;
+        }
 
-    public String getCompany() {
-        return company;
-    }
+        public String getCompany() {
+            return company;
+        }
 
-    public void setCompany(String company) {
-        this.company = company;
-    }
+        public void setCompany(String company) {
+            this.company = company;
+        }
 
-    public String getPhone() {
-        return phone;
-    }
+        public String getPhone() {
+           return phone;
+        }
 
-    public void setPhone(String phone) {
-        this.phone = phone;
-    }
+        public void setPhone(String phone) {
+            this.phone = phone;
+        }
 
-    public String getEmail() {
-        return email;
-    }
+        public String getEmail() {
+            return email;
+        }
 
-    public void setEmail(String email) {
-        this.email = email;
-    }
+        public void setEmail(String email) {
+            this.email = email;
+         }
 
-    @Override
-    public String toString() {
-        return firstName + ", " + lastName + ", " + email + ", " + phone + ", " + company;
-    }
+        @Override
+        public String toString() {
+             return firstName + ", " + lastName + ", " + email + ", " + phone + ", " + company;
+        }
     }
 
 
